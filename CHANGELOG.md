@@ -18,3 +18,8 @@ mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 - Paket contoh 30 soal orisinal (10 TWK, 10 TIU, 10 TKP) lengkap dengan
   pembahasan, teruji validator paket soal.
 - CI GitHub Actions untuk lint, typecheck, test, dan build.
+
+### Diubah
+
+- Dependabot dibatasi ke update minor dan patch (dikelompokkan, mingguan);
+  bump mayor diabaikan dan akan dinaikkan manual saat milestone.
